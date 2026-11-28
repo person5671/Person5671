@@ -9,7 +9,7 @@
 ---
 
 ## I'm currently learning
-- More C++
+- C++
 
 ---
 
